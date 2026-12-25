@@ -1,0 +1,36 @@
+name: "Report in English"
+description: "Tell us about a bug"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### How to get the log file
+        1. Start the game and press **Shift + 8** to open the console. If the game crashed or froze, you can restart it first.
+        2. Type `getlogs` and press Enter.
+        3. A folder opens. Drag `BugReport-(date).zip` into the "Log file" box below.
+
+        Everything you post here is public. The game removes Steam IDs and your Windows user name from the logs before zipping them. You may delete the `saves` folder and `screenshot.png` from the zip before uploading.
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+      description: "What did you do, and what went wrong? Card or enemy names help a lot."
+      placeholder: "Example: I played Defend and ended my turn. I still had Residue, but I lost HP."
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: "Log file"
+      description: "Drag the zip file into this box. If it is over 25 MB, delete the crashes folder inside the zip."
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "Solo or multiplayer?"
+      options:
+        - "Solo"
+        - "Multiplayer"

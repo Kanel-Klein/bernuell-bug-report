@@ -1,0 +1,36 @@
+name: "日本語で報告する"
+description: "不具合を教えてください"
+title: "[バグ] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### ログファイルの作り方
+        1. ゲームを起動し、**Shift + 8** を押してコンソールを開きます。ゲームが落ちた、または止まった場合は、起動し直してからでも大丈夫です。
+        2. `getlogs` と入力して Enter を押します。
+        3. フォルダーが開いたら、`BugReport-日付.zip` を下の「ログファイル」の欄にドラッグしてください。
+
+        ここに投稿した内容とファイルは誰でも見られます。Steam ID とパソコンのユーザー名は、ゲームがログから消してからまとめます。zip の中の `saves` フォルダー（セーブデータ）と `screenshot.png`（現在の画面）は、消してから投稿しても構いません。
+  - type: textarea
+    id: what
+    attributes:
+      label: "何が起きましたか？"
+      description: "何をしたときに、どうなったかを書いてください。カードや敵の名前があると見つけやすくなります。"
+      placeholder: "例：防御を使ってターンを終えたら、残留物があるのに HP が減った。"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: "ログファイル"
+      description: "zip ファイルをこの欄にドラッグすると添付されます。25MB を超えて添付できないときは、zip の中の crashes フォルダーを消してください。"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "一人プレイですか、マルチですか？"
+      options:
+        - "一人"
+        - "マルチ"

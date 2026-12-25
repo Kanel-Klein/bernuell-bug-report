@@ -1,0 +1,38 @@
+name: "用中文反馈"
+description: "请告诉我们遇到的 bug"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 如何获取日志文件
+        1. 打开游戏，按 **Shift + 8** 打开控制台。如果游戏崩溃或卡住，重新启动游戏后再操作也可以。
+        2. 输入 `getlogs`（请使用英文输入法），然后按回车。
+        3. 文件夹会自动打开，请把 `BugReport-日期.zip` 拖到下面的“日志文件”栏里。
+
+        这里的内容和文件所有人都能看到。游戏在打包时会从日志中去掉 Steam ID 和电脑用户名。上传前，也可以把压缩包里的 `saves` 文件夹（存档）和 `screenshot.png`（当前截图）删掉。
+
+        如果 GitHub 打不开，也可以直接在创意工坊留言。
+  - type: textarea
+    id: what
+    attributes:
+      label: "发生了什么？"
+      description: "请写下做了什么、出现了什么问题。写上卡牌或敌人的名字会更容易查找。"
+      placeholder: "例：打出防御后结束回合，明明还有残留物，生命值却减少了。"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: "日志文件"
+      description: "把 zip 文件拖到这里即可上传。如果超过 25MB 无法上传，请删除压缩包里的 crashes 文件夹。"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "单人还是多人？"
+      options:
+        - "单人"
+        - "多人"
