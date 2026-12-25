@@ -13,7 +13,7 @@ body:
 
         这里的内容和文件所有人都能看到。游戏在打包时会从日志中去掉 Steam ID 和电脑用户名。上传前，也可以把压缩包里的 `saves` 文件夹（存档）和 `screenshot.png`（当前截图）删掉。
 
-        如果 GitHub 打不开，也可以直接在创意工坊留言。
+        如果不想公开日志，请改用 [Google 表单](https://docs.google.com/forms/d/e/1FAIpQLSfBxzObCfFVkjRtKHH0D5lQIc40Th5HgECL2hUTNzY9qDAhXg/viewform)，只有作者能看到。
   - type: textarea
     id: what
     attributes:

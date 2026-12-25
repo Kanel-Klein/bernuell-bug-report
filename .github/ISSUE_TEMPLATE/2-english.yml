@@ -12,6 +12,8 @@ body:
         3. A folder opens. Drag `BugReport-(date).zip` into the "Log file" box below.
 
         Everything you post here is public. The game removes Steam IDs and your Windows user name from the logs before zipping them. You may delete the `saves` folder and `screenshot.png` from the zip before uploading.
+
+        If you would rather not post your log publicly, use [this Google form](https://docs.google.com/forms/d/e/1FAIpQLSfBxzObCfFVkjRtKHH0D5lQIc40Th5HgECL2hUTNzY9qDAhXg/viewform) instead. Only the mod author can see it.
   - type: textarea
     id: what
     attributes:

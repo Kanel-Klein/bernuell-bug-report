@@ -12,6 +12,8 @@ body:
         3. 폴더가 열리면 `BugReport-날짜.zip` 파일을 아래 "로그 파일" 칸에 끌어다 놓습니다.
 
         이곳에 올린 글과 파일은 누구나 볼 수 있습니다. 스팀 번호와 컴퓨터 사용자 이름은 게임이 로그에서 지우고 묶습니다. 묶음 안의 `saves` 폴더(저장 파일)와 `screenshot.png`(지금 화면)는 빼고 올려도 됩니다.
+
+        로그를 공개하고 싶지 않으면 [구글 폼](https://docs.google.com/forms/d/e/1FAIpQLSfBxzObCfFVkjRtKHH0D5lQIc40Th5HgECL2hUTNzY9qDAhXg/viewform)으로 보내 주세요. 그쪽은 제작자만 봅니다.
   - type: textarea
     id: what
     attributes:

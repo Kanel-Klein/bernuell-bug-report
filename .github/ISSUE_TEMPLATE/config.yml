@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: "Google Forms"
+    url: "https://docs.google.com/forms/d/e/1FAIpQLSfBxzObCfFVkjRtKHH0D5lQIc40Th5HgECL2hUTNzY9qDAhXg/viewform"
+    about: "로그를 공개하고 싶지 않을 때 / Keep your log private / 不想公开日志时 / ログを公開したくない場合"
   - name: "Steam Workshop"
     url: "https://steamcommunity.com/sharedfiles/filedetails/?id=3862259160"
     about: "Bernuell, the Lamb"

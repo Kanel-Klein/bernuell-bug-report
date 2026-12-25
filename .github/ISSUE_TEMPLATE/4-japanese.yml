@@ -12,6 +12,8 @@ body:
         3. フォルダーが開いたら、`BugReport-日付.zip` を下の「ログファイル」の欄にドラッグしてください。
 
         ここに投稿した内容とファイルは誰でも見られます。Steam ID とパソコンのユーザー名は、ゲームがログから消してからまとめます。zip の中の `saves` フォルダー（セーブデータ）と `screenshot.png`（現在の画面）は、消してから投稿しても構いません。
+
+        ログを公開したくない場合は、[Google フォーム](https://docs.google.com/forms/d/e/1FAIpQLSfBxzObCfFVkjRtKHH0D5lQIc40Th5HgECL2hUTNzY9qDAhXg/viewform)から送ってください。見るのは作者だけです。
   - type: textarea
     id: what
     attributes:
